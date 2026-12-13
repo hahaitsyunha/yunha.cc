@@ -1,0 +1,25 @@
+body {
+  background-color: #fdf6ff;
+  color: #2b2340;
+  font-family: Verdana, sans-serif;
+}
+
+h1 {
+  color: rgb(100, 163, 163);
+}
+
+{
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  border: 3px solid #2b2340;
+  padding: 16px;
+  margin-bottom: 20px;
+}
